@@ -1,0 +1,287 @@
+
+
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Arial", sans-serif;
+  
+}
+
+body {
+  background: #f7f7f7;
+  color: #333;
+  
+  
+}
+
+/* ----------------------------
+   CONTAINER
+-----------------------------*/
+.container {
+  width: 90%;
+  max-width: 1200px;
+  margin: auto;
+  
+}
+
+/* ----------------------------
+   HEADER
+-----------------------------*/
+.site-header {
+  background: white;
+  padding: 15px 0;
+  box-shadow: 0 3px 8px rgba(0,0,0,0.1);
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  
+}
+
+.header-inner {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.logo img {
+  height: 60px;
+  width: auto;
+}
+
+.main-nav ul {
+  display: flex;
+  gap: 25px;
+  list-style: none;
+}
+
+.main-nav a {
+  text-decoration: none;
+  font-weight: 600;
+  color: #444;
+}
+
+.main-nav a:hover,
+.main-nav .active {
+  color: #0099cc;
+}
+
+/* ----------------------------
+   BUTTONS
+-----------------------------*/
+.btn,
+.btn-cta,
+.btn-primary,
+.btn-secondary {
+  display: inline-block;
+  padding: 12px 25px;
+  border-radius: 6px;
+  text-decoration: none;
+  font-weight: bold;
+  transition: 0.3s;
+}
+
+.btn-primary {
+  background: #0099cc;
+  color: #fff;
+}
+
+.btn-primary:hover {
+  background: #007eaa;
+}
+
+.btn-secondary {
+  background: #fff;
+  border: 1px solid #0099cc;
+  color: #0099cc;
+}
+
+.btn-secondary:hover {
+  background: #0099cc;
+  color: white;
+}
+
+/* CTA dans le header */
+.btn-cta {
+  background: #ff9800;
+  color: white;
+}
+
+.btn-cta:hover {
+  background: #e08600;
+}
+
+/* ----------------------------
+   HERO / BANNIÈRE
+-----------------------------*/
+.hero {
+  height: 80vh;
+  position: relative;
+}
+
+.hero-slide {
+  height: 100%;
+  display: flex;
+  align-items: center;
+
+  background-image: url("../Photos/arriere_plan.png");
+  background-size: cover;
+  background-position: center;
+  position: relative;
+}
+
+
+.hero-content {
+  position: relative;
+  color: white;
+  z-index: 2;
+  max-width: 600px;
+}
+
+.hero h1 {
+  font-size: 3rem;
+  margin-bottom: 15px;
+}
+
+.lead {
+  font-size: 1.2rem;
+  margin-bottom: 25px;
+}
+
+/* ----------------------------
+   SERVICES
+-----------------------------*/
+.services {
+  padding: 60px 0;
+  text-align: center;
+}
+
+.services h2 {
+  margin-bottom: 15px;
+}
+
+.services-grid {
+  margin-top: 40px;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 25px;
+}
+
+.service-card {
+  background: white;
+  padding: 20px;
+  border-radius: 8px;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+  transition: 0.3s;
+}
+
+.service-card:hover {
+  transform: translateY(-5px);
+}
+
+.service-card .icon {
+  font-size: 40px;
+  margin-bottom: 10px;
+}
+
+/* ----------------------------
+   PROMOTIONS
+-----------------------------*/
+.promotions {
+  padding: 60px 0;
+  
+}
+
+.promo-list {
+  display: grid;
+  gap: 25px;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+}
+
+.promo-card {
+  background: white;
+  padding: 20px;
+  border-radius: 8px;
+  border-left: 5px solid #0099cc;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+}
+
+.promo-card h3 {
+  margin-bottom: 10px;
+}
+
+.link-more {
+  margin-top: 10px;
+  display: inline-block;
+  color: #0099cc;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+.link-more:hover {
+  text-decoration: underline;
+}
+
+/* ----------------------------
+   TÉMOIGNAGES
+-----------------------------*/
+.testimonials {
+  padding: 60px 0;
+  text-align: center;
+}
+
+blockquote {
+  background: white;
+  padding: 25px;
+  border-left: 5px solid #ff9800;
+  display: inline-block;
+  border-radius: 6px;
+}
+
+/* ----------------------------
+   FOOTER
+-----------------------------*/
+.site-footer {
+  background: #222;
+  color: white;
+  padding: 40px 0;
+}
+
+.footer-inner {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px,1fr));
+  gap: 30px;
+}
+
+.footer-col h3 {
+  margin-bottom: 10px;
+}
+
+.footer-col a {
+  color: #ddd;
+  text-decoration: none;
+}
+
+.footer-col a:hover {
+  color: #fff;
+}
+
+.site-credit {
+  margin-top: 25px;
+  text-align: center;
+  font-size: 0.9rem;
+}
+
+/* ----------------------------
+   RESPONSIVE
+-----------------------------*/
+@media (max-width: 768px) {
+  .hero h1 {
+    font-size: 2.2rem;
+  }
+  
+  .main-nav ul {
+    gap: 15px;
+  }
+}

@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>À propos – Agence de Voyage</title>
+    <link rel="stylesheet" href="../PageCSS/Apropos.css">
+</head>
+
+<body>
+
+    <!-- HEADER -->
+    <header class="site-header">
+        <div class="container header-inner">
+
+            <a href="Accueil.html" class="logo">
+                <img src="../Photos/logo.png" alt="Logo Agence">
+            </a>
+
+            <nav class="main-nav">
+                <ul>
+                    <li><a href="Accueil.html">Accueil</a></li>
+                    <li><a href="Destinations.html">Destinations</a></li>
+                    <li><a href="Reservation.html">Réservations</a></li>
+                    <li><a href="Apropos.html" class="active">À propos</a></li>
+                    <li><a href="Contact.html">Contact</a></li>
+                </ul>
+            </nav>
+
+        </div>
+    </header>
+
+    <!-- TITRE -->
+    <section class="page-header">
+        <div class="container">
+            <h1>À propos de notre agence</h1>
+            <p>Découvrez qui nous sommes et pourquoi nous aimons organiser vos voyages.</p>
+        </div>
+    </section>
+
+    <!-- PRESENTATION -->
+    <section class="about-section container">
+
+        <div class="about-text">
+            <h2>Notre histoire</h2>
+            <p>
+                Notre agence de voyage a été créée avec une seule mission : offrir les meilleures expériences 
+                de voyage à nos clients. Depuis plusieurs années, nous proposons des destinations variées,
+                un service professionnel et un accompagnement complet avant, pendant et après votre voyage.
+            </p>
+            <p>
+                Notre passion pour le tourisme nous pousse à améliorer nos services chaque jour et à vous offrir 
+                des voyages sur mesure adaptés à vos besoins.
+            </p>
+        </div>
+
+        <div class="about-image">
+            <img src="../Photos/logo.png" alt="Agence de voyage">
+        </div>
+
+    </section>
+
+    <!-- MISSION & VALEURS -->
+    <section class="values-section container">
+
+        <h2>Notre mission</h2>
+
+        <div class="values-cards">
+
+            <div class="value-card">
+                <h3>🌍 Expertise</h3>
+                <p>Nous sélectionnons les meilleures destinations et partenaires pour garantir un voyage réussi.</p>
+            </div>
+
+            <div class="value-card">
+                <h3>🤝 Confiance</h3>
+                <p>Nous accompagnons nos clients avant, pendant et après leur séjour.</p>
+            </div>
+
+            <div class="value-card">
+                <h3>⭐ Qualité</h3>
+                <p>Un service professionnel, des prix transparents et une satisfaction garantie.</p>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="site-footer">
+        <div class="container footer-inner">
+
+            <div class="footer-col">
+                <h3>Contact</h3>
+                <p>Rue du Tourisme 1000<br>Tunis, Tunisie</p>
+                <p>Tél : +216 00 000 000</p>
+            </div>
+
+            <div class="footer-col">
+                <h3>Liens utiles</h3>
+                <ul>
+                    <li><a href="Reservation.html">Réserver</a></li>
+                    <li><a href="Destinations.html">Destinations</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-col">
+                <h3>Réseaux sociaux</h3>
+                <p>Facebook - Instagram - Twitter</p>
+            </div>
+
+        </div>
+
+        <div class="footer-bottom">
+            <p>&copy; <span id="year"></span> Agence de Voyage – Tous droits réservés.</p>
+        </div>
+    </footer>
+
+    <script src="../PageJS/Apropos.js" defer></script>
+    <script>
+        document.getElementById('year').textContent = new Date().getFullYear();
+    </script>
+</body>
+</html>

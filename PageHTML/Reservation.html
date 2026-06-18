@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Réservations – Agence de Voyage</title>
+    <link rel="stylesheet" href="../PageCSS/Reservation.css">
+</head>
+
+<body>
+
+    <!-- HEADER -->
+    <header class="site-header">
+        <div class="container header-inner">
+
+            <a href="Accueil.html" class="logo">
+                <img src="../Photos/logo.png" alt="Logo de l'agence">
+            </a>
+
+            <nav class="main-nav">
+                <ul>
+                    <li><a href="Accueil.html">Accueil</a></li>
+                    <li><a href="Destinations.html">Destinations</a></li>
+                    <li><a href="Reservation.html" class="active">Réservations</a></li>
+                    <li><a href="Apropos.html">À propos</a></li>
+                    <li><a href="Contact.html">Contact</a></li>
+                </ul>
+            </nav>
+
+        </div>
+    </header>
+
+    <!-- SECTION TITRE -->
+    <section class="page-header">
+        <div class="container">
+            <h1>Réservation</h1>
+            <p>Remplissez le formulaire ci-dessous pour réserver votre voyage.</p>
+        </div>
+    </section>
+
+    <!-- FORMULAIRE DE RÉSERVATION -->
+    <section class="reservation-section container">
+
+        <div class="form-container">
+
+            <h2>Formulaire de réservation</h2>
+
+            <form id="reservationForm">
+
+                <!-- Destination -->
+                <div class="form-group">
+                    <label for="destination">Destination</label>
+                    <select id="destination" required>
+                        <option value="">Sélectionnez une destination</option>
+                        <option value="Turquie">Turquie</option>
+                        <option value="France">France</option>
+                        <option value="Maldives">Maldives</option>
+                        <option value="Maroc">Maroc</option>
+                        <option value="Égypte">Égypte</option>
+                        <option value="Italie">Italie</option>
+                        <option value="Grèce">Grèce</option>
+                        <option value="Bali">Bali</option>
+                    </select>
+                </div>
+
+                <!-- Dates -->
+                <div class="form-group">
+                    <label for="date">Date de départ</label>
+                    <input type="date" id="date" required>
+                </div>
+
+                <!-- Nombre de voyageurs -->
+                <div class="form-group">
+                    <label for="voyageurs">Nombre de voyageurs</label>
+                    <input type="number" id="voyageurs" min="1" required placeholder="Ex : 2">
+                </div>
+
+                <!-- Nom complet -->
+                <div class="form-group">
+                    <label for="nom">Nom complet</label>
+                    <input type="text" id="nom" required placeholder="Votre nom et prénom">
+                </div>
+
+                <!-- Email -->
+                <div class="form-group">
+                    <label for="email">Adresse email</label>
+                    <input type="email" id="email" required placeholder="exemple@mail.com">
+                </div>
+
+                <!-- Téléphone -->
+                <div class="form-group">
+                    <label for="telephone">Numéro de téléphone</label>
+                    <input type="tel" id="telephone" required placeholder="+216 ...">
+                </div>
+
+                <!-- Message -->
+                <div class="form-group">
+                    <label for="message">Message (optionnel)</label>
+                    <textarea id="message" rows="4" placeholder="Informations supplémentaires"></textarea>
+                </div>
+
+                <!-- Bouton -->
+                <button type="submit" class="btn-submit">Envoyer la réservation</button>
+
+            </form>
+        </div>
+
+        <!-- INFO LATÉRALE -->
+        <aside class="info-box">
+            <h3>Pourquoi réserver chez nous ?</h3>
+            <ul>
+                <li>✔ Meilleurs prix garantis</li>
+                <li>✔ Service client disponible 24h/24 et 7j/7</li>
+                <li>✔ Paiement sécurisé</li>
+                <li>✔ Destinations sélectionnées par des experts</li>
+            </ul>
+
+            <h3>Besoin d'aide ?</h3>
+            <p>Contactez-nous par téléphone ou email. Nous serons ravis de vous aider.</p>
+        </aside>
+
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="site-footer">
+        <div class="container footer-inner">
+
+            <div class="footer-col">
+                <h3>Contact</h3>
+                <p>Adresse : Rue du Tourisme 1000<br>Tunis, Tunisie</p>
+                <p>Tél : +216 00 000 000</p>
+            </div>
+
+            <div class="footer-col">
+                <h3>Liens rapides</h3>
+                <ul>
+                    <li><a href="Apropos.html">À propos</a></li>
+                    <li><a href="Contact.html">Nous contacter</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-col">
+                <h3>Réseaux sociaux</h3>
+                <p>Facebook - Instagram - Twitter</p>
+            </div>
+
+        </div>
+
+        <div class="footer-bottom">
+            <p>&copy; <span id="year"></span> Agence de Voyage – Tous droits réservés.</p>
+        </div>
+    </footer>
+
+    <script src="../PageJS/Reservation.js" defer></script>
+    <script>
+        document.getElementById('year').textContent = new Date().getFullYear();
+    </script>
+</body>
+</html>

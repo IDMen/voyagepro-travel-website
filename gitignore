@@ -1,0 +1,21 @@
+# System files
+.DS_Store
+Thumbs.db
+
+# Editor files
+.vscode/
+.idea/
+
+# Logs
+*.log
+
+# Environment files
+.env
+
+# Python cache, if used for local server/testing
+__pycache__/
+*.pyc
+
+# Optional database files
+# Uncomment this if magasin.db is not required for the static website
+# magasin.db

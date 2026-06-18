@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Destinations – Agence de Voyage</title>
+    <link rel="stylesheet" href="../PageCSS/Destinations.css">
+</head>
+<body>
+    <!-- HEADER -->
+    <header class="site-header">
+        <div class="container header-inner">
+
+            <a href="Accueil.html" class="logo">
+                <img src="../Photos/logo.png" alt="Logo de l'agence">
+            </a>
+
+            <nav class="main-nav">
+                <ul>
+                    <li><a href="Accueil.html">Accueil</a></li>
+                    <li><a href="Destinations.html" class="active">Destinations</a></li>
+                    <li><a href="Reservation.html">Réservations</a></li>
+                    <li><a href="Apropos.html">À propos</a></li>
+                    <li><a href="Contact.html">Contact</a></li>
+                </ul>
+            </nav>
+
+        </div>
+    </header>
+
+    <!-- SECTION TITRE -->
+    <section class="page-header">
+        <div class="container">
+            <h1>Nos Destinations</h1>
+            <p>Explorez nos destinations les plus populaires et trouvez votre prochain voyage de rêve.</p>
+        </div>
+    </section>
+
+    <!-- LISTE DES DESTINATIONS -->
+    <section class="destinations container">
+
+        <!-- Destination 1 -->
+        <article class="destination-card">
+            <img src="../Photos/turquie.jpg" alt="Turquie">
+            <h3>Turquie</h3>
+            <p>Découvrez Istanbul, ses monuments historiques et ses paysages magnifiques.</p>
+            <a href="Reservation.html" class="btn">Réserver</a>
+        </article>
+
+        <!-- Destination 2 -->
+        <article class="destination-card">
+            <img src="../Photos/france.jpg" alt="France">
+            <h3>France</h3>
+            <p>Visitez Paris, la ville de l'amour, et dégustez la gastronomie française.</p>
+            <a href="Reservation.html" class="btn">Réserver</a>
+        </article>
+
+        <!-- Destination 3 -->
+        <article class="destination-card">
+            <img src="../Photos/maldives.jpg" alt="Maldives">
+            <h3>Maldives</h3>
+            <p>Vivez un séjour paradisiaque sur les plus belles îles du monde.</p>
+            <a href="Reservation.html" class="btn">Réserver</a>
+        </article>
+
+        <!-- Destination 4 -->
+        <article class="destination-card">
+            <img src="../Photos/maroc.webp" alt="Maroc">
+            <h3>Maroc</h3>
+            <p>Partez à la découverte du désert, des souks colorés et de la culture marocaine.</p>
+            <a href="Reservation.html" class="btn">Réserver</a>
+        </article>
+
+        <!-- Destination 5 -->
+        <article class="destination-card">
+            <img src="../Photos/egypte.jpg" alt="Égypte">
+            <h3>Égypte</h3>
+            <p>Explorez les pyramides, les temples et l'histoire fascinante de l'Égypte antique.</p>
+            <a href="Reservation.html" class="btn">Réserver</a>
+        </article>
+
+        <!-- Destination 6 -->
+        <article class="destination-card">
+            <img src="../Photos/italy.jpg" alt="Italie">
+            <h3>Italie</h3>
+            <p>Admirez les paysages de Toscane et découvrez la cuisine italienne authentique.</p>
+            <a href="Reservation.html" class="btn">Réserver</a>
+        </article>
+
+        <!-- Destination 7 -->
+        <article class="destination-card">
+            <img src="../Photos/grece.jpg" alt="Grèce">
+            <h3>Grèce</h3>
+            <p>Découvrez les îles idylliques, les ruines antiques et la cuisine méditerranéenne.</p>
+            <a href="Reservation.html" class="btn">Réserver</a>
+        </article>
+
+        <!-- Destination 8 -->
+        <article class="destination-card">
+            <img src="../Photos/bali.jpg" alt="Bali">
+            <h3>Bali</h3>
+            <p>Explorez les temples, les rizières en terrasses et les plages de cette île enchanteresse.</p>
+            <a href="Reservation.html" class="btn">Réserver</a>
+        </article>
+
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="site-footer">
+        <div class="container footer-inner">
+
+            <div class="footer-col">
+                <h3>Contact</h3>
+                <p>Adresse : Rue du Tourisme 1000<br>Tunis, Tunisie</p>
+                <p>Tél : +216 00 000 000</p>
+            </div>
+
+            <div class="footer-col">
+                <h3>Liens rapides</h3>
+                <ul>
+                    <li><a href="Apropos.html">À propos</a></li>
+                    <li><a href="Contact.html">Nous contacter</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-col">
+                <h3>Réseaux sociaux</h3>
+                <p>Facebook - Instagram - Twitter</p>
+            </div>
+
+        </div>
+
+        <div class="footer-bottom">
+            <p>&copy; <span id="year"></span> Agence de Voyage – Tous droits réservés.</p>
+        </div>
+    </footer>
+
+    <script src="../PageJS/Destinations.js" defer></script>
+    <script>
+        document.getElementById('year').textContent = new Date().getFullYear();
+    </script>
+</body>
+</html>

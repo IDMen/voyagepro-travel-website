@@ -1,0 +1,153 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Agence de Voyage — Accueil</title>
+  <link rel="stylesheet" href="../PageCSS/Accueil.css">
+  <script src="../PageJS/Accueil.js" defer></script>
+</head>
+<body>
+    <!-- HEADER -->
+    <header class="site-header">
+        <div class="container header-inner">
+
+            <a href="Accueil.html" class="logo">
+                <img src="../Photos/logo.png" alt="Logo Agence">
+            </a>
+
+            <nav class="main-nav">
+                <ul>
+                    <li><a href="Accueil.html" class="active">Accueil</a></li>
+                    <li><a href="Destinations.html">Destinations</a></li>
+                    <li><a href="Reservation.html">Réservations</a></li>
+                    <li><a href="Apropos.html">À propos</a></li>
+                    <li><a href="Contact.html">Contact</a></li>
+                </ul>
+            </nav>
+
+        </div>
+    </header>
+
+  <!-- Bannière principale (Hero) -->
+  <section class="hero" aria-label="Bannière principale">
+    <div class="hero-slide" aria-hidden="false">
+      <!-- Image en background via CSS pour responsivité -->
+      <div class="hero-content container">
+        <h1>Découvrez vos destinations de rêve</h1>
+        <p class="lead">Des voyages sur mesure, des prix compétitifs et un service personnalisé.</p>
+        <div class="hero-actions">
+          <a href="Reservation.html" class="btn btn-primary">Réservez maintenant</a>
+          <a href="#services" class="btn btn-secondary">Nos services</a>
+        </div>
+      </div>
+    </div>
+
+    <!-- Indicateurs de carousel -->
+    <div class="hero-indicators" aria-hidden="true">
+      <button class="dot active" aria-label="Destination 1"></button>
+      <button class="dot" aria-label="Destination 2"></button>
+      <button class="dot" aria-label="Destination 3"></button>
+    </div>
+  </section>
+
+  <!-- Présentation rapide des services -->
+  <section id="services" class="services container" aria-label="Nos services">
+    <h2>Nos services</h2>
+    <p class="section-desc">Voyages en famille, escapades romantiques, circuits aventure — nous organisons tout.</p>
+
+    <div class="services-grid">
+      <article class="service-card">
+        <div class="icon">🏖️</div>
+        <h3>Plage &amp; Détente</h3>
+        <p>Hôtels tout confort et activités en bord de mer.</p>
+      </article>
+
+      <article class="service-card">
+        <div class="icon">🏕️</div>
+        <h3>Aventure</h3>
+        <p>Circuits accompagnés et expériences en plein air.</p>
+      </article>
+
+      <article class="service-card">
+        <div class="icon">💑</div>
+        <h3>Escapades romantiques</h3>
+        <p>Week-ends et séjours sur mesure pour deux.</p>
+      </article>
+
+      <article class="service-card">
+        <div class="icon">👨‍👩‍👧‍👦</div>
+        <h3>Voyages en famille</h3>
+        <p>Formules adaptées à petits et grands.</p>
+      </article>
+    </div>
+  </section>
+
+  <!-- Promotions / Offres spéciales -->
+  <section class="promotions container" aria-label="Promotions">
+    <h2>Offres spéciales</h2>
+    <div class="promo-list">
+      <article class="promo-card">
+        <h3>50% — Séjour été</h3>
+        <p>Réservez avant le 30 juin et bénéficiez de réductions exceptionnelles.</p>
+        <a href="Destinations.html" class="link-more">Voir l'offre</a>
+      </article>
+
+      <article class="promo-card">
+        <h3>Week-end romantique</h3>
+        <p>Pack tout inclus pour un séjour inoubliable.</p>
+        <a href="Reservation.html" class="link-more">Réserver</a>
+      </article>
+    </div>
+  </section>
+
+  <!-- Section témoignages -->
+  <section class="testimonials container" aria-label="Témoignages">
+    <h2>Avis clients</h2>
+    <blockquote>
+      <p>« Super expérience, service impeccable et prix compétitifs. »</p>
+      <footer>— Lina K., cliente satisfaite</footer>
+    </blockquote>
+  </section>
+
+  <!-- Footer -->
+  <footer class="site-footer" role="contentinfo">
+    <div class="container footer-inner">
+      <div class="footer-col contact">
+        <h3>Contact</h3>
+        <address>
+          Agence VoyagePro<br>
+          12 Rue du Tourisme, 1000 Tunis<br>
+          Tél : +216 00 000 000<br>
+          Email : info@voyagepro.tn
+        </address>
+      </div>
+
+      <div class="footer-col social">
+        <h3>Suivez-nous</h3>
+        <ul class="social-list">
+          <li><a href="#" aria-label="Facebook">Facebook</a></li>
+          <li><a href="#" aria-label="Instagram">Instagram</a></li>
+          <li><a href="#" aria-label="Twitter">Twitter</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col legal">
+        <h3>Mentions</h3>
+        <ul>
+          <li><a href="Apropos.html">À propos</a></li>
+          <li><a href="Contact.html">Nous contacter</a></li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="site-credit container">
+      <p>&copy; <span id="year"></span> VoyagePro — Tous droits réservés.</p>
+    </div>
+  </footer>
+
+  <script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>

@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact – Agence de Voyage</title>
+    <link rel="stylesheet" href="../PageCSS/Contact.css">
+</head>
+
+<body>
+
+    <!-- HEADER -->
+    <header class="site-header">
+        <div class="container header-inner">
+
+            <a href="Accueil.html" class="logo">
+                <img src="../Photos/logo.png" alt="Logo Agence">
+            </a>
+
+            <nav class="main-nav">
+                <ul>
+                    <li><a href="Accueil.html">Accueil</a></li>
+                    <li><a href="Destinations.html">Destinations</a></li>
+                    <li><a href="Reservation.html">Réservations</a></li>
+                    <li><a href="Apropos.html">À propos</a></li>
+                    <li><a href="Contact.html" class="active">Contact</a></li>
+                </ul>
+            </nav>
+
+        </div>
+    </header>
+
+    <!-- TITRE -->
+    <section class="page-header">
+        <div class="container">
+            <h1>Contactez-nous</h1>
+            <p>Envoyez-nous un message ou visitez-nous directement à l'agence.</p>
+        </div>
+    </section>
+
+    <!-- SECTION CONTACT -->
+    <section class="contact-section container">
+
+        <!-- FORMULAIRE -->
+        <div class="form-container">
+            <h2>Formulaire de contact</h2>
+
+            <form id="contactForm">
+
+                <div class="form-group">
+                    <label for="nom">Nom complet</label>
+                    <input type="text" id="nom" placeholder="Votre nom et prénom" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="email">Adresse email</label>
+                    <input type="email" id="email" placeholder="exemple@mail.com" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="telephone">Numéro de téléphone</label>
+                    <input type="tel" id="telephone" placeholder="+216 ..." required>
+                </div>
+
+                <div class="form-group">
+                    <label for="message">Votre message</label>
+                    <textarea id="message" rows="5" placeholder="Écrivez votre message ici..." required></textarea>
+                </div>
+
+                <button type="submit" class="btn-submit">Envoyer</button>
+
+                <!-- Message succès -->
+                <div class="success-message" id="successMessage">Votre message a été envoyé avec succès !</div>
+
+            </form>
+        </div>
+
+        <!-- INFOS CONTACT -->
+        <aside class="info-box">
+            <h2>Nos informations</h2>
+            <p><strong>Adresse :</strong><br>Rue du Tourisme 1000, Tunis</p>
+            <p><strong>Téléphone :</strong><br>+216 00 000 000</p>
+            <p><strong>Email :</strong><br>contact@agencevoyage.com</p>
+        </aside>
+
+    </section>
+
+    <!-- CARTE -->
+    <section>
+        <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d122654.49638373223!2d10.535653896549608!3d35.82830642909408!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x130275759ac9d10d%3A0x698e3915682cef7d!2sSousse!5e1!3m2!1sfr!2stn!4v1765876643777!5m2!1sfr!2stn" width="100%" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="site-footer">
+        <div class="container footer-inner">
+
+            <div class="footer-col">
+                <h3>Contact</h3>
+                <p>Rue du Tourisme 1000<br>Tunis, Tunisie</p>
+                <p>Tél : +216 00 000 000</p>
+            </div>
+
+            <div class="footer-col">
+                <h3>Liens utiles</h3>
+                <ul>
+                    <li><a href="Reservation.html">Réserver</a></li>
+                    <li><a href="Destinations.html">Destinations</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-col">
+                <h3>Réseaux sociaux</h3>
+                <p>Facebook - Instagram - Twitter</p>
+            </div>
+
+        </div>
+
+        <div class="footer-bottom">
+            <p>&copy; <span id="year"></span> Agence de Voyage – Tous droits réservés.</p>
+        </div>
+    </footer>
+
+    <script src="../PageJS/Contact.js" defer></script>
+    <script>
+        document.getElementById('year').textContent = new Date().getFullYear();
+    </script>
+</body>
+</html>
